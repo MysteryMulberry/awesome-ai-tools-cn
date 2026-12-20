@@ -48,6 +48,7 @@
 | [ComfyUI](docs/guides/) | 节点式AI图像工作流 | 开源 | ✅ |
 | [Suno](docs/guides/) | AI音乐创作平台 | SaaS | ❌ |
 | [Gamma](docs/guides/) | AI快速生成专业演示文稿 | SaaS | ❌ |
+| [Ace Data Cloud Studio](docs/guides/branded-image-workspace.md) | 用现有商品图生成海报初稿，支持用品牌工作台进行客户试用 | SaaS | ❌ |
 
 ### 💻 编程与开发
 
