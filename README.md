@@ -89,6 +89,7 @@
 |------|-----------|------|------|
 | [Ollama](docs/guides/) | 一键本地运行LLM | 开源 | ✅ |
 | [vLLM](docs/guides/) | 高性能推理引擎，PagedAttention | 开源 | ✅ |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | 开源自托管 AI API 网关，兼容 OpenAI 与 Anthropic，支持密钥池故障转移与用量计费 | 开源 | ✅ |
 | [Open WebUI](docs/guides/) | ChatGPT风格Web界面 | 开源 | ✅ |
 | [AnythingLLM](docs/guides/) | 全功能私有文档问答 | 开源 | ✅ |
 | [SiliconFlow](docs/guides/) | 国内AI推理云平台 | SaaS | ❌ |
