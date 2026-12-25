@@ -64,6 +64,7 @@
 |------|-----------|------|------|
 | [Perplexity](docs/guides/) | AI搜索引擎，精准引用 | SaaS | ❌ |
 | [Notion AI](docs/guides/) | Notion内置AI写作助手 | SaaS | ❌ |
+| [高斯课堂（ai-teacher.me）](https://ai-teacher.me/) | 面向初中数学与几何的 AI 一对一拍照讲题与动态几何课堂，语音、板书和图形同步，支持追问（免登录可试听 3 节） | SaaS | ❌ |
 
 ### 🎙️ 语音与多模态
 
