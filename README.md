@@ -48,6 +48,7 @@
 | [ComfyUI](docs/guides/) | 节点式AI图像工作流 | 开源 | ✅ |
 | [Suno](docs/guides/) | AI音乐创作平台 | SaaS | ❌ |
 | [Gamma](docs/guides/) | AI快速生成专业演示文稿 | SaaS | ❌ |
+| [LobbyClip](https://www.lobbyclip.com/) / [中文指南](docs/guides/lobbyclip.md) | 双照片生成朋友、情侣或宠物的 Hotel Lobby 风格短片 | SaaS | ❌ |
 
 ### 💻 编程与开发
 
